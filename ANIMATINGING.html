@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Advanced Animated Website</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial;
+            scroll-behavior: smooth;
+            background: #0f2027;
+            color: white;
+            transition: 0.5s;
+        }
+
+        /* DARK MODE */
+        .light {
+            background: #ffffff;
+            color: black;
+        }
+
+        /* NAVBAR */
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            padding: 20px 50px;
+            background: rgba(0, 0, 0, 0.6);
+            position: fixed;
+            width: 100%;
+            top: 0;
+        }
+
+        .menu a {
+            margin: 0 15px;
+            color: white;
+            text-decoration: none;
+        }
+
+        /* BUTTON */
+        .toggle-btn {
+            padding: 5px 10px;
+            background: orange;
+            border: none;
+            cursor: pointer;
+        }
+
+        /* SECTIONS */
+        section {
+            min-height: 100vh;
+            padding-top: 120px;
+            text-align: center;
+        }
+
+        /* PARALLAX HERO */
+        .hero {
+            background: url('bg.jpg') fixed;
+            background-size: cover;
+        }
+
+        .hero h1 {
+            font-size: 50px;
+            animation: fadeIn 2s forwards;
+        }
+
+        .hero button {
+            padding: 10px 20px;
+            margin-top: 20px;
+            background: orange;
+            border: none;
+            animation: zoomIn 2s forwards;
+        }
+
+        /* CARDS */
+        .cards {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .card {
+            width: 250px;
+            margin: 20px;
+            padding: 15px;
+            background: #1c1c1c;
+            border-radius: 10px;
+            transition: 0.5s;
+        }
+
+        .card:hover {
+            transform: scale(1.1);
+            box-shadow: 0 0 20px cyan;
+        }
+
+        .card img {
+            width: 100%;
+            border-radius: 10px;
+        }
+
+        /* ANIMATIONS */
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+            }
+
+            to {
+                opacity: 1;
+            }
+        }
+
+        @keyframes zoomIn {
+            from {
+                transform: scale(0);
+            }
+
+            to {
+                transform: scale(1);
+            }
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <div class="navbar">
+        <div>MySite</div>
+        <div class="menu">
+            <a href="#home">Home</a>
+            <a href="#services">Services</a>
+            <a href="#contact">Contact</a>
+            <a href="#creative">Creative</a>
+            <button class="toggle-btn" onclick="toggleMode()">🌙</button>
+        </div>
+    </div>
+
+    <!-- HERO -->
+    <section id="home" class="hero">
+        <h1>Advanced Animated Website</h1>
+        <p>With Parallax, Dark Mode & Animations</p>
+        <button onclick="clickBtn()">Explore</button>
+    </section>
+
+    <!-- SERVICES -->
+    <section id="services">
+        <h2>Our Services</h2>
+        <div class="cards">
+            <div class="card">
+                <img src="web.jpg">
+                <h3>Web Design</h3>
+            </div>
+
+            <div class="card">
+                <img src="development.jpg">
+                <h3>Development</h3>
+            </div>
+            <div class="card">
+                <img src="development.jpg">
+                <h3>Development</h3>
+            </div>
+
+
+
+            <div class="card">
+                <img src="technology.jpg">
+                <h3>Technology</h3>
+            </div>
+        </div>
+        <section id="home" class="hero">
+
+            <div class="hero-content">
+                <div class="text">
+                    <h1>Web Design Animation</h1>
+                    <p>Creative animated website using HTML, CSS and JavaScript.
+                        Animation in web design is the use of movement and visual effects to make webpage elements more
+                        interactive and attractive.
+                    </p>
+                    <button onclick="clickBtn()">Explore</button>
+                </div>
+
+                <div class="image">
+                    <img src="web-design.jpg.jpg" alt="Web Design">
+                </div>
+            </div>
+
+        </section>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact">
+        <h2>Contact Us</h2>
+        <p>Email: example@gmail.com</p>
+        <div class="image">
+            <img src="contact.jpg"">
+        </div>
+    </div>
+</section>
+<section id=" Creative">
+            <h2>CREATIVE</h2>
+            <p>MORE ADVANCED</p>
+            <p>"Animation is not the art of drawings that move but the art of movements that are drawn.”
+            </p>
+            <div class="image">
+                <img src="creative.jpg"">
+                <section id="home" class="hero">
+        <button onclick="clickBtn()">More Options</button>
+    </section>
+        </div>
+    </div>
+</section>
+
+<script>
+    function clickBtn() {
+        alert(" Welcome!");
+    } // dark mode function toggleMode() { document.body.classList.toggle("light"); } </script>
+
+</body>
+
+</html>
